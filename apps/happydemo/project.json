@@ -1,0 +1,68 @@
+{
+  "name": "happydemo",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/happydemo/src",
+  "projectType": "application",
+  "targets": {
+    "build": {
+      "executor": "@nrwl/webpack:webpack",
+      "outputs": ["{options.outputPath}"],
+      "defaultConfiguration": "production",
+      "options": {
+        "compiler": "babel",
+        "outputPath": "dist/apps/happydemo",
+        "index": "apps/happydemo/src/index.html",
+        "baseHref": "/",
+        "main": "apps/happydemo/src/main.tsx",
+        "polyfills": "apps/happydemo/src/polyfills.ts",
+        "tsConfig": "apps/happydemo/tsconfig.app.json",
+        "assets": [
+          "apps/happydemo/src/favicon.ico",
+          "apps/happydemo/src/assets"
+        ],
+        "styles": ["apps/happydemo/src/styles.scss"],
+        "scripts": [],
+        "webpackConfig": "apps/happydemo/webpack.config.js",
+        "postcssConfig": "app/happydemo/postcss.config.js"
+      },
+      "configurations": {
+        "development": {
+          "extractLicenses": false,
+          "optimization": false,
+          "sourceMap": true,
+          "vendorChunk": true
+        },
+        "production": {
+          "fileReplacements": [
+            {
+              "replace": "apps/happydemo/src/environments/environment.ts",
+              "with": "apps/happydemo/src/environments/environment.prod.ts"
+            }
+          ],
+          "optimization": true,
+          "outputHashing": "all",
+          "sourceMap": false,
+          "namedChunks": false,
+          "extractLicenses": true,
+          "vendorChunk": false
+        }
+      }
+    },
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["apps/happydemo/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "options": {
+        "jestConfig": "apps/happydemo/jest.config.ts",
+        "passWithNoTests": true
+      }
+    }
+  },
+  "tags": []
+}

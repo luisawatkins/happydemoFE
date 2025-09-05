@@ -1,0 +1,118 @@
+.settingContainer :global {
+    h3,
+    h4,
+    h2,
+    span,
+    p,
+    label,
+    .invalid-feedback {
+      margin-bottom: 0;
+    }
+    h4,
+    .newH6 {
+      color: #717171;
+    }
+    label {
+      color: #000;
+      font-size: (0.0625 * 12) + rem;
+      font-weight: 500;
+    }
+    .d-flexnumber {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 0;
+      .number {
+        width: (0.0625 * 215) + rem;
+        .react-select__control {
+          border-top-right-radius: 0;
+          border-bottom-right-radius: 0;
+        }
+      }
+      input {
+        border-top-left-radius: 0;
+        border-bottom-left-radius: 0;
+      }
+    }
+    h3 {
+      font-weight: 800;
+      margin-bottom: (0.0625 * 20) + rem;
+    }
+    .nav {
+      .nav-item {
+        display: flex;
+        flex-direction: row;
+        font-size: (0.0625 * 14) + rem;
+        font-weight: 500;
+        color: var(--Black_Clr);
+        gap: (0.0625 * 50) + rem;
+        align-items: flex-start;
+  
+      }
+    }
+    .d-flex {
+      flex-direction: row;
+      align-items: center;
+      gap: (0.0625 * 20) + rem;
+      .photo {
+        position: relative;
+        .uploadeImg {
+          width: (0.0625 * 156) + rem;
+          height: (0.0625 * 156) + rem;
+          border-radius: 50%;
+        }
+        input {
+          width: (0.0625 * 156) + rem;
+          height: (0.0625 * 156) + rem;
+          opacity: 0;
+          position: absolute;
+          top: -158px;
+          left: auto;
+        }
+        .delete {
+          position: absolute;
+          top: (0.0625 * 10) + rem;
+          right: (0.0625 * 10) + rem;
+          cursor: pointer;
+          z-index: 1;
+        }
+      }
+    }
+    .userDetails {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: (0.0625 * 10) + rem;
+      padding: (0.0625 * 10) + rem;
+      img {
+        width: auto;
+        height: auto;
+      }
+      p {
+        color: #000;
+      }
+      span {
+        color: #717171;
+        font-size: (0.0625 * 12) + rem;
+      }
+    }
+    .card {
+      padding: 40px (0.0625 * 20) + rem;
+      height: (0.0625 * 270) + rem;
+      .heading {
+        font-weight: 700;
+      }
+      h2 {
+        span {
+          font-size: (0.0625 * 8) + rem;
+        }
+      }
+    }
+
+    .disable-link.nav-link.active::after
+    {
+      opacity: 0.3 !important;
+    }
+    
+  }
+  

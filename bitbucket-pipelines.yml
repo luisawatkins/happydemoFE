@@ -1,0 +1,33 @@
+image: atlassian/default-image:4
+ 
+pipelines:
+
+  branches:
+
+    restore-dev:
+
+      - step:
+
+          name: Deploy build folder to S3
+
+          script:
+
+            - export DEBIAN_FRONTEND=noninteractive
+
+            - ln -fs /usr/share/zoneinfo/Asia/Kolkata /etc/localtime
+
+            - echo "Asia/Kolkata" > /etc/timezone
+
+            - apt-get update && apt-get install -y awscli
+
+            - echo "Uploading build folder to S3..."
+
+            - aws s3 sync dist/apps/happydemo/ s3://happydemo-website/ 
+
+            - echo "Waiting for 3 minutes before triggering CloudFront invalidation..."
+
+            - sleep 180
+
+            - echo "Invalidating CloudFront cache..."
+
+            - aws cloudfront create-invalidation --distribution-id E3Q8JV7JIU7LHO --paths "/*"  

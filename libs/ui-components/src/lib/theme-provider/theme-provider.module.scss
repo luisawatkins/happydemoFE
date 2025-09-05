@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+:root {
+  --theme-clr: #FF6D00;
+  --black-clr:#000000;
+  --white-clr:#fff;
+  --link-clr:#9D4EDD;
+  --gray-clr:#676767;
+  --gray-back-clr:#F9F9F9;
+  --gray-100: #f8f8f8;
+  --scrollbar-thumb-clr: #bdbdbd;
+  --red-clr: #ff0000;
+  --table-back-clr: #f4f4f4;
+  --table-hover-clr : rgba(57,138,239,.1);
+  --white-clr-500: #e5e5ef;
+  --base-font-size: 16px;
+}
+html{
+  font-size: var(--base-font-size);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+  font-family: 'Geist', sans-serif;
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Geist', sans-serif;
+  font-family: "Inter", sans-serif;
+  box-sizing: border-box;
+}
+
+
+h1{
+  font-size: calc(0.0625 * 28rem);
+  font-weight: 600;
+}
+h2{
+  font-size: (0.0625 * 24) + rem;
+  font-weight: 600;
+}
+h3{
+  font-size: (0.0625 * 20) + rem;
+  font-weight: 500;
+}
+h4{
+  font-size: (0.0625 * 18) + rem ;
+  font-weight: 400 ;
+}
+h5{
+  font-size: (0.0625 * 16) + rem ;
+  font-weight: 400 ;
+}
+h6{
+  font-size: (0.0625 * 14) + rem ;
+  font-weight: 400 ;
+}
+p{
+  font-size: (0.0625 * 12) + rem ;
+  font-weight: 600 ;
+}
+
+@media screen and (max-width:1024px) {
+  h1{
+    font-size: 28px;
+    color: red;
+  }
+  h2{
+    font-size: 24px;
+  }
+  h3{
+    font-size: 20px;
+  }
+  h4{
+    font-size: 18px;
+  }
+  h5{
+    font-size: 16px;
+  }
+  h6{
+    font-size: 14px;
+  }
+  p{
+    font-size: 12px;
+  }
+}

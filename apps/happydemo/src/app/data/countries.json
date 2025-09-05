@@ -1,0 +1,52 @@
+[
+    {
+        "name": "United States",
+        "code": "US",
+        "phoneCode": "+1"
+    },
+    {
+        "name": "United Kingdom",
+        "code": "GB",
+        "phoneCode": "+44"
+    },
+    {
+        "name": "Canada",
+        "code": "CA",
+        "phoneCode": "+1"
+    },
+    {
+        "name": "Australia",
+        "code": "AU",
+        "phoneCode": "+61"
+    },
+    {
+        "name": "India",
+        "code": "IN",
+        "phoneCode": "+91"
+    },
+    {
+        "name": "Germany",
+        "code": "DE",
+        "phoneCode": "+49"
+    },
+    {
+        "name": "France",
+        "code": "FR",
+        "phoneCode": "+33"
+    },
+    {
+        "name": "China",
+        "code": "CN",
+        "phoneCode": "+86"
+    },
+    {
+        "name": "Brazil",
+        "code": "BR",
+        "phoneCode": "+55"
+    },
+    {
+        "name": "Japan",
+        "code": "JP",
+        "phoneCode": "+81"
+    }
+]

@@ -1,0 +1,118 @@
+.container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.loader {
+  width: 48px;
+  height: 48px;
+  border: 5px solid var(--theme-clr);
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.loader-container {
+  --loader-size: 60px;
+  --dot-size: calc(var(--loader-size) * 0.1);
+  --stroke-width: calc(var(--loader-size) * 0.1);
+  --play-width: calc(var(--loader-size) * 0.28);
+  --play-height: calc(var(--loader-size) * 0.21);
+
+  position: relative;
+  width: var(--loader-size);
+  height: var(--loader-size);
+}
+
+.rotating-group {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  animation: rotate 2s linear infinite;
+}
+
+.arc-svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.arc-path {
+  fill: none;
+  stroke: #ff6b35;
+  stroke-width: var(--stroke-width);
+  stroke-linecap: round;
+}
+
+.dot {
+  position: absolute;
+  width: var(--dot-size);
+  height: var(--dot-size);
+  background: #000;
+  border-radius: 50%;
+  z-index: 10;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.35));
+}
+
+.dot-1 {
+  top: calc(var(--loader-size) * 0.15);
+  right: calc(var(--loader-size) * 0.32);
+  transform: translate(50%, -50%);
+}
+
+.dot-2 {
+  bottom: calc(var(--loader-size) * 0.15);
+  left: calc(var(--loader-size) * 0.32);
+  transform: translate(-50%, 50%);
+}
+
+.play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 0;
+  height: 0;
+  border-left: var(--play-width) solid #000;
+  border-top: var(--play-height) solid transparent;
+  border-bottom: var(--play-height) solid transparent;
+  margin-left: calc(var(--loader-size) * 0.04);
+  z-index: 10;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.35));
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loader-text {
+  font-size: 12px;
+}
+
+.loadercontainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}

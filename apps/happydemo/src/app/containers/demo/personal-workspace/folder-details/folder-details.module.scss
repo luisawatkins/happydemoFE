@@ -1,0 +1,98 @@
+.container :global {
+  .demos {
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    border: 0;
+    padding-top: 0;
+    h2 {
+      margin-bottom: 10px;
+    }
+    .col-sm-3 {
+      .card {
+        // border-radius: 8px;
+        border: 1px solid #cccbc8;
+        background: #f6f9ff;
+        min-height: 280px;
+        .img {
+          height: 200px;
+          // background-color: #676767;
+          transition: all 0.5s ease;
+          overflow: hidden;
+          cursor: pointer;
+          border-radius: 4px;
+          img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+          }
+          &:hover {
+            img {
+              transform: scale(1.1);
+            }
+          }
+        }
+        .main {
+          padding: 10px;
+          .dropdown {
+            .btn-success {
+              padding: 0;
+              border: 0;
+              background-color: transparent;
+              color: #000;
+              &::after {
+                display: none;
+              }
+            }
+            .dropdown-menu {
+              padding: 0;
+              width: max-content;
+              .dropdown-item {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                gap: 20px;
+                color: #000000;
+                padding: 13px;
+              }
+            }
+          }
+          h5 {
+            color: #454545;
+            margin-bottom: 10px;
+          }
+          h6 {
+            color: #676767;
+          }
+        }
+      }
+    }
+  }
+}
+.loadercontainer {
+  height: 80vh;
+  width: 70vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.loader {
+  width: 30px;
+  height: 30px;
+  border: 5px solid var(--theme-clr);
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

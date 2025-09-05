@@ -1,0 +1,23 @@
+.container {
+    width: 100%;
+    padding-top: 30px;
+    .flexDiv{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        margin-bottom: 20px;
+        h4{
+            color: #000;
+        }
+    }
+    h6{
+        margin-bottom: 20px;
+        color: var(--gray-clr);
+    }
+}
+
+.flexDiv {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}

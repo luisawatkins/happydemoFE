@@ -1,0 +1,339 @@
+.container :global {
+    background-color: #f9f9f9;
+
+    .header {
+        background: rgba(255, 255, 255, 1);
+        border-bottom: (0.0625 * 1) + rem solid rgba(204, 203, 200, 1);
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: (0.0625 * 30) + rem;
+
+        .leftside {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: (0.0625 * 20) + rem;
+
+            .edit {
+                margin-right: (0.0625 * 10) + rem;
+                width: (0.0625 * 12) + rem;
+                height: (0.0625 * 12) + rem;
+            }
+
+            .editCion {
+                margin-left: (0.0625 * 10) + rem;
+                width: (0.0625 * 12) + rem;
+                height: (0.0625 * 12) + rem;
+            }
+        }
+
+        button {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+
+        .dropdown {
+            .btn-success {
+                padding: 0;
+                border: 0;
+                background-color: transparent;
+                color: #000;
+
+                &::after {
+                    display: none;
+                }
+            }
+
+            .dropdown-menu {
+                padding: 0;
+                width: max-content;
+
+                .dropdown-item {
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    gap: 20px;
+                    color: #000000;
+                    padding: 13px;
+                }
+            }
+        }
+
+        .rightside {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: (0.0625 * 20) + rem;
+
+            .edit {
+                margin-right: (0.0625 * 10) + rem;
+                width: (0.0625 * 12) + rem;
+                height: (0.0625 * 12) + rem;
+            }
+        }
+    }
+
+    .mainDiv {
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        height: 90vh;
+
+        .leftSide {
+            background-color: #fff;
+            border-right: 1px solid #cccbc8;
+            padding: 20px;
+            width: 316px;
+            height: 100%;
+
+            .flexDiv {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+                margin-bottom: 12px;
+
+                h5 {
+                    color: #676767;
+                }
+
+                img {
+                    cursor: pointer;
+                }
+            }
+
+            .add {
+                color: #ff6d00;
+                font-size: 18px;
+                font-weight: 500;
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                justify-content: center;
+                padding: 5px;
+                background-color: #f5f4f1;
+                border-radius: 8px;
+                border: 1px dashed #cccbc8;
+                margin-bottom: 30px;
+                gap: 10px;
+                cursor: pointer;
+            }
+
+            .AddSection {
+                color: #000;
+                font-size: 18px;
+                font-weight: 500;
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                justify-content: center;
+                padding: 5px;
+                background-color: #f5f4f1;
+                border-radius: 8px;
+                border: 1px solid #cccbc8;
+                margin-bottom: 30px;
+                cursor: pointer;
+            }
+        }
+
+        .rightSide {
+            width: calc(100vw - 316px);
+            height: 100%;
+
+            .container {
+                .row {
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    justify-content: center;
+                    height: 100%;
+                    padding: 40px;
+
+                    .doData {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: center;
+                        height: 70vh;
+                        text-align: center;
+
+                        h2 {
+                            color: #000;
+                            margin-bottom: 10px;
+                        }
+
+                        button {
+                            display: flex;
+                            flex-direction: row;
+                            align-items: center;
+                            gap: 10px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .imageView {
+        border: (0.0625 * 1) + rem solid #ccc;
+        border-radius: (0.0625 * 5) + rem;
+        margin-top: (0.0625 * 10) + rem;
+
+        h3 {
+            margin-bottom: (0.0625 * 10) + rem;
+        }
+
+        img {
+            width: -webkit-fill-available;
+            height: -webkit-fill-available;
+        }
+
+        .edit {
+            margin-right: (0.0625 * 10) + rem;
+            width: (0.0625 * 12) + rem;
+            height: (0.0625 * 12) + rem;
+        }
+
+        h6 {
+            font-size: (0.0625 * 18) + rem;
+            color: rgba(103, 103, 103, 1);
+            margin-bottom: 0;
+        }
+
+        p {
+            color: #fff;
+            font-weight: 500;
+            text-wrap: wrap;
+            text-align: left;
+            text-transform: capitalize;
+        }
+
+        .custom-container {
+            height: 100%;
+            padding: 0 !important;
+
+            .container-fluid {
+                .justify-content-center {
+                    padding: 0 !important;
+                }
+            }
+        }
+
+        .headerNew {
+            background-color: #f3f4f6;
+            padding: 15px !important;
+
+            .dot1 {
+                padding: (0.0625 * 5) + rem;
+                border-radius: 50%;
+                background-color: #f87171;
+            }
+
+            .dot2 {
+                padding: (0.0625 * 5) + rem;
+                border-radius: 50%;
+                background-color: #facc15;
+            }
+
+            .dot3 {
+                padding: (0.0625 * 5) + rem;
+                border-radius: 50%;
+                background-color: #4ade80;
+            }
+
+            svg {
+                cursor: pointer;
+            }
+
+            .demoStepsDetailsTitle {
+                padding: (0.0625 * 5) + rem 90px;
+                border-radius: (0.0625 * 20) + rem;
+                background-color: #e5e7eb;
+
+                h6 {
+                    margin-bottom: 0;
+                    font-size: (0.0625 * 10) + rem !important;
+                    color: #000;
+                }
+            }
+        }
+
+        .zoomed-div {
+            margin: auto;
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .zoomed-div.fullscreen {
+            width: 120%;
+            height: 86vh;
+        }
+    }
+}
+
+.ValidateModal :global {
+    h4 {
+        color: #7b2cbf;
+    }
+
+    .modal-body {
+        .container {
+            .row {
+                .card {
+                    border: 0;
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    justify-content: space-between;
+
+                    .data {
+                        display: flex;
+                        flex-direction: row;
+                        align-items: center;
+                        gap: 10px;
+
+                        span {
+                            padding: 10px 15px;
+                            border-radius: 8px;
+                            background-color: #ff6d001a;
+                            color: #ff6d00;
+                            font-size: 24px;
+                            font-weight: 600;
+                        }
+
+                        .dataTwo {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: flex-start;
+                            gap: 8px;
+
+                            h5 {
+                                color: #000;
+                                font-weight: 600;
+                            }
+
+                            ul {
+                                padding: 0;
+                                margin: 0;
+                                display: flex;
+                                flex-direction: row;
+                                align-items: center;
+                                gap: 10px;
+
+                                li {
+                                    list-style: none;
+                                    font-size: 14px;
+                                    color: #676767;
+                                    font-weight: 400;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

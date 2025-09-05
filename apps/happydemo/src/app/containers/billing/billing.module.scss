@@ -1,0 +1,160 @@
+.billing-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+
+  h2 {
+    margin-bottom: 1rem;
+    color: #333;
+  }
+
+  h4 {
+    color: #000;
+    font-size: (0.0625 * 18) + rem;
+    font-weight: 600;
+  }
+
+  .plan-card {
+    height: 100%;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .recommended-badge {
+      position: absolute;
+      top: 0;
+      right: 0;
+      background-color: #ff6f00;
+      color: white;
+      padding: 0.25rem 0.75rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border-bottom-left-radius: 0.5rem;
+    }
+
+    .plan-header {
+      padding: 1.5rem;
+      border-bottom: 1px solid #eaeaea;
+
+      .plan-title {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+      }
+
+      .plan-price {
+        display: flex;
+        align-items: baseline;
+        margin-bottom: 1rem;
+
+        .amount {
+          font-size: 2rem;
+          font-weight: 700;
+        }
+
+        .period {
+          margin-left: 0.25rem;
+          color: #6b7280;
+        }
+      }
+    }
+
+    .plan-features {
+      padding: 1.5rem;
+
+      ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+
+        li {
+          display: flex;
+          align-items: center;
+          margin-bottom: 0.75rem;
+
+          svg {
+            flex-shrink: 0;
+            margin-right: 0.5rem;
+            color: #10b981;
+          }
+        }
+      }
+    }
+
+    .plan-footer {
+      padding: 1.5rem;
+      border-top: 1px solid #eaeaea;
+    }
+
+    &.selected {
+      border: 2px solid #2d70c8;
+      box-shadow: 0 4px 12px rgba(45, 112, 200, 0.1);
+    }
+  }
+
+  // Payment section styles
+  .payment-section {
+    margin-top: 2rem;
+    padding: 2rem;
+    border: 1px solid #eaeaea;
+    border-radius: 0.5rem;
+    background-color: #f9fafb;
+
+    .payment-methods {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+
+      .payment-method {
+        flex: 1;
+        min-width: 120px;
+        padding: 1rem;
+        border: 1px solid #e5e7eb;
+        border-radius: 0.5rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all 0.2s ease;
+
+        &:hover {
+          background-color: #f3f4f6;
+        }
+
+        &.selected {
+          border-color: #2d70c8;
+          background-color: rgba(45, 112, 200, 0.05);
+        }
+
+        img {
+          height: 32px;
+          margin-bottom: 0.5rem;
+        }
+      }
+    }
+  }
+
+  // Action buttons
+  .action-buttons {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+  }
+
+  // Loading state
+  .loading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+  }
+}

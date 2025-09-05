@@ -1,0 +1,487 @@
+/* Main container */
+.BillingContainer {
+  width: 100%;
+ 
+  .table-container {
+    width: 100%;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+  }
+ 
+  .history-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+ 
+    th {
+      background: #F8F9FA;
+      padding: 16px;
+      font-weight: 600;
+      color: #212529;
+      text-align: left;
+      border-bottom: 1px solid #E9ECEF;
+ 
+      &:first-child {
+        border-top-left-radius: 8px;
+      }
+ 
+      &:last-child {
+        border-top-right-radius: 8px;
+      }
+    }
+ 
+    td {
+      padding: 16px;
+      border-bottom: 1px solid #E9ECEF;
+      color: #495057;
+    }
+ 
+    tr:last-child td {
+      border-bottom: none;
+ 
+      &:first-child {
+        border-bottom-left-radius: 8px;
+      }
+ 
+      &:last-child {
+        border-bottom-right-radius: 8px;
+      }
+    }
+  }
+ 
+  .col-invoice {
+    width: 20%;
+  }
+ 
+  .col-amount {
+    width: 15%;
+  }
+ 
+  .col-date {
+    width: 20%;
+  }
+ 
+  .col-status {
+    width: 15%;
+  }
+ 
+  .col-action {
+    width: 10%;
+    text-align: center;
+  }
+ 
+  .status-badge {
+    padding: 2px 12px;
+    border-radius: 16px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: capitalize;
+ 
+    &.status-paid {
+      background-color: #E8F5E9;
+      color: #2E7D32;
+    }
+ 
+    &.status-pending {
+      background-color: #FFF3E0;
+      color: #E65100;
+    }
+ 
+    &.status-failed {
+      background-color: #FFEBEE;
+      color: #C62828;
+    }
+  }
+ 
+  .download-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+ 
+    &:hover {
+      background-color: #F8F9FA;
+    }
+ 
+    &:disabled {
+      cursor: not-allowed;
+      opacity: 0.5;
+    }
+  }
+ 
+  .download-icon {
+    width: 20px;
+    height: 20px;
+    color: #6C757D;
+  }
+ 
+  .loading-row, .no-data-row {
+    text-align: center;
+    color: #6C757D;
+    padding: 32px !important;
+  }
+ 
+  .pagination-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    // padding: 16px;
+    // border-top: 1px solid #E9ECEF;
+ 
+    .pagination-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      border: 1px solid #DEE2E6;
+      border-radius: 4px;
+      background-color: white;
+      color: #495057;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+ 
+      &:hover:not(:disabled) {
+        background-color: #F8F9FA;
+        border-color: #CED4DA;
+      }
+ 
+      &:disabled {
+        cursor: not-allowed;
+        opacity: 0.5;
+      }
+    }
+ 
+    .pagination-numbers {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+ 
+      .page-number {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 32px;
+        height: 32px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 14px;
+        color: #495057;
+        border: 1px solid #e2e8f0;
+ 
+        &.active {
+          background-color: #FF6D00;
+          border-color: #FF6D00;
+          color: white;
+          font-weight: 500;
+        }
+ 
+        &:hover:not(.active) {
+          background-color: #F8F9FA;
+          border-color: #DEE2E6;
+        }
+      }
+    }
+  }
+}
+ 
+/* Card styling */
+.billingCard {
+  height: 100%;
+  background-color: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+ 
+.cardHeader {
+  text-align: center;
+  margin-bottom: 16px;
+}
+ 
+.cardTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+ 
+.cardDescription {
+  color: #666;
+  font-size: 14px;
+}
+ 
+/* Table container */
+.table-container {
+  position: relative;
+  width: 100%;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+ 
+.scrollable-table-wrapper {
+  width: 100%;
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+ 
+  /* Custom scrollbar */
+  &::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+ 
+  &::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+  }
+ 
+  &::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+  }
+ 
+  &::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+  }
+}
+ 
+/* Table styling */
+.history-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+ 
+  /* Fixed header */
+  .fixed-header {
+    position: sticky;
+    top: 0;
+    // z-index: 10;
+    background-color: #f8fafc;    
+    th {
+      padding: 16px 10px;
+      font-weight: 600;
+      font-size: 14px;
+      color: #4b5563;
+      text-align: left;
+      border-bottom: 2px solid #e2e8f0;
+      white-space: nowrap;
+     
+      &:first-child {
+        padding-left: 16px;
+      }
+     
+      &:last-child {
+        padding-right: 16px;
+      }
+    }
+  }
+ 
+  /* Table body */
+  tbody {
+    tr {
+      &:hover {
+        background-color: #f8fafc;
+      }
+     
+      &:nth-child(even) {
+        background-color: #fcfcfc;
+      }
+     
+      td {
+        padding: 14px 12px;
+        border-bottom: 1px solid #e2e8f0;
+        font-size: 14px;
+        color: #4b5563;
+       
+        &:first-child {
+          padding-left: 16px;
+        }
+       
+        &:last-child {
+          padding-right: 16px;
+        }
+      }
+     
+      &:last-child td {
+        border-bottom: none;
+      }
+    }
+  }
+}
+ 
+/* Column widths */
+.col-invoice {
+  width: 20%;
+}
+ 
+.col-amount {
+  width: 15%;
+}
+ 
+.col-date {
+  width: 20%;
+}
+ 
+.col-status {
+  width: 15%;
+}
+ 
+.col-action {
+  width: 10%;
+  text-align: center;
+}
+ 
+/* Status badge styling */
+.status-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+ 
+.status-paid {
+  background-color: #d4f7dc;
+  color: #0c6634;
+}
+ 
+.status-unpaid {
+  background-color: #ffecd1;
+  color: #95591e;
+}
+ 
+.status-pending {
+  background-color: #e0f0ff;
+  color: #0069d9;
+}
+ 
+.status-failed {
+  background-color: #ffe0e0;
+  color: #dc3545;
+}
+ 
+/* Download button styling */
+.download-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+ 
+  &:hover {
+    background-color: #e9ecef;
+    transform: scale(1.1);
+  }
+ 
+  &:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(108, 117, 125, 0.5);
+  }
+ 
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+ 
+.download-icon {
+  width: 20px;
+  height: 20px;
+  align-items: center;
+  color: #f7922e;
+  // margin-right: 50px;
+}
+ 
+/* Download icon alternative style */
+.downloadIcon {
+  width: 20px;
+  height: 20px;
+  color: #6c757d;
+}
+ 
+/* No data styling */
+.no-data-row td {
+  text-align: center;
+  padding: 30px !important;
+  color: #6b7280;
+  font-style: italic;
+  font-size: 14px;
+}
+ 
+/* Loading and error states */
+.loadingState,
+.errorState,
+.emptyState {
+  padding: 24px;
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+ 
+.errorState {
+  color: #dc3545;
+}
+ 
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .history-table {
+    .fixed-header th,
+    tbody td {
+      padding: 12px 8px;
+     
+      &:first-child {
+        padding-left: 12px;
+      }
+     
+      &:last-child {
+        padding-right: 12px;
+      }
+    }
+  }
+ 
+  .scrollable-table-wrapper {
+    &::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+  }
+}
+ 
+@media (max-width: 576px) {
+  .col-invoice {
+    min-width: 140px;
+  }
+ 
+  .col-amount {
+    min-width: 100px;
+  }
+ 
+  .col-date {
+    min-width: 120px;
+  }
+ 
+  .col-status {
+    min-width: 100px;
+  }
+ 
+  .col-action {
+    min-width: 70px;
+  }
+}
+ 

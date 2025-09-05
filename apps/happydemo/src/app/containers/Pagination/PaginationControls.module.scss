@@ -1,0 +1,29 @@
+.pagination-container {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.pagination-button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ff6d00;
+  background-color: transparent;
+  color: #ff6d00;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.pagination-button.active {
+  background-color: #ff6d00;
+  color: white;
+}
+
+.pagination-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

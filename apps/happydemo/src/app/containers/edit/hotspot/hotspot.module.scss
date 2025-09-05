@@ -1,0 +1,205 @@
+.hotspotContainer :global {
+  position: relative;
+
+  img {
+    position: relative;
+  }
+
+  .editModal {
+    position: absolute;
+    background-color: #ff6d00;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 12px;
+    color: #fff;
+    border-radius: 8px;
+    width: max-content;
+
+    .arrow {
+      width: 20px !important;
+      height: 22px !important;
+      margin-left: 10px;
+    }
+  }
+
+  .EditHotspot {
+    width: 395px;
+    min-height: 330px;
+    position: absolute;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0px 0px 7px 0px rgba(0, 0, 0, 0.5);
+
+    .header {
+      width: 100%;
+      padding: 10px;
+      background-color: #ff6d00;
+
+      h2 {
+        color: #fff;
+        margin-bottom: 0;
+      }
+    }
+
+    .body {
+      padding: 10px;
+      padding-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+
+      .d-flex {
+        margin-bottom: 20px;
+
+        img {
+          cursor: pointer;
+          width: 24px;
+          height: 24px;
+        }
+
+        h1 {
+          margin-bottom: 0;
+        }
+
+        .button {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          gap: 15px;
+        }
+
+        .dot {
+          background-color: #f6f6f6;
+          height: 80px;
+          width: 111px;
+          border-radius: 8px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+        }
+
+        .active {
+          border: 1px solid #ff6d00;
+        }
+
+        .text {
+          background-color: #f6f6f6;
+          height: 80px;
+          width: 111px;
+          border-radius: 8px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}
+
+.hospot {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.hospot:before {
+  content: '';
+  width: inherit;
+  height: inherit;
+  border: 2px solid #ff6d00;
+  border-radius: inherit;
+  position: absolute;
+  z-index: -10;
+  opacity: 0;
+  animation: 2s expand cubic-bezier(0.29, 0, 0, 1) infinite;
+  animation-delay: 1s;
+}
+
+@keyframes expand {
+  1% {
+    width: 0;
+    height: 0;
+    opacity: 1;
+  }
+
+  100% {
+    width: 350%;
+    height: 350%;
+    opacity: 0;
+    border-color: #fff;
+    background-color: none;
+    border-width: 20px;
+  }
+}
+
+
+@keyframes border-dance {
+  0% {
+    border-style: dashed;
+  }
+
+  50% {
+    border-style: dotted;
+  }
+
+  100% {
+    border-style: dashed;
+  }
+}
+
+.animate-border-dance {
+  animation: border-dance 1.5s infinite linear;
+}
+
+
+.blurRegion {
+  backdrop-filter: blur(4px);
+  background-color: rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  z-index: 100;
+
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+  }
+
+  &.selected {
+    border: 2px solid #3b82f6 !important;
+    background-color: rgba(59, 130, 246, 0.1);
+  }
+
+  &.editing {
+    border: 2px dashed #8b5cf6;
+    background-color: rgba(139, 92, 246, 0.1);
+  }
+}
+
+.deleteButton {
+  transition: all 0.2s ease;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+}
+
+.blurRegionRemoving {
+  animation: fadeOut 0.3s ease-out forwards;
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}

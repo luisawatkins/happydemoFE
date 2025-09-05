@@ -1,0 +1,6 @@
+.view-container :global {
+    // background: #fff;
+    margin: (0.0625 * -24) + rem 0;
+    padding: (0.0625 * 24) + rem;
+    min-height: calc(100vh - 90px);
+}

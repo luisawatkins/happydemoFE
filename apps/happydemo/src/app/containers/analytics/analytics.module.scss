@@ -1,0 +1,97 @@
+.container :global {
+    .card{
+        border: 0;
+        box-shadow: none;
+        .col-sm-4{
+            .card{
+                border: 1px solid #CCCBC8;
+                padding: 20px;
+                h1{
+                    color: #313D44;
+                }
+                .flexDiv{
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    justify-content: space-between;
+                    margin-bottom: 10px;
+                    h6{
+                        color: #313D44;
+                        font-size: 13px;
+                    }
+                }
+                .flexNew{
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    margin-top: 10px;
+                    gap: 10px;
+                    p{
+                        color: #313D44;
+                        font-weight: 400;
+                        span{
+                            color: #7B2CBF;
+                        }
+                    }
+                }
+            }
+        }
+        table{
+            thead{
+                tr{
+                    th{
+                        // color: var(--theme-clr) !important;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.pagination-controls {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.pagination-buttons {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.pagination-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 0.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  background-color: white;
+  color: #374151;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover:not(:disabled) {
+    background-color: #f3f4f6;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &.active {
+    background-color: #ff6f00;
+    border-color: #ff6f00;
+    color: white;
+  }
+  .recharts-surface
+  {
+    font-size: 12px;
+  }
+}
